@@ -770,7 +770,7 @@ function Contact() {
     >
       <div className="max-w-6xl mx-auto px-6 md:px-10 py-24 md:py-32">
         <div className="font-mono text-[11px] tracking-widest2 uppercase text-paper/85 mb-6">
-          Tip Line / Dead Drop
+          Tip Line
         </div>
 
         <div className="relative">
@@ -785,7 +785,7 @@ function Contact() {
               Leave a tip.
             </h2>
             <p className="mt-6 max-w-2xl text-lg md:text-xl text-ink/85 leading-[1.55]">
-              If you’re building GTM at a post-PMF B2B company and suspect there’s signal hiding in your market, I’d love to go investigate. Reach out.
+              If you’re building GTM at a post-PMF B2B company and suspect there’s signal hiding in your market, I’d love to go investigate.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3">
               <a
